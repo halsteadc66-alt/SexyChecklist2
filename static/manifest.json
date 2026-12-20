@@ -1,7 +1,7 @@
 {
   "name": "Sexy Checklist",
   "short_name": "Sexy Checklist",
-  "description": "A private, installable checklist for planning the night.",
+  "description": "A super duper checklist for planning a sexy night.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
